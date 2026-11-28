@@ -3,23 +3,14 @@
   "entries": [
     {
       "sport": "Futebol masculino",
-      "title": "Premier League / Champions League",
-      "start": "",
-      "end": "",
-      "description": "Em andamento na temporada europeia; datas específicas variam. Acompanhar Real Madrid e Manchester City.",
-      "url": "https://www.premierleague.com/",
-      "kind": "atual",
-      "verified": "2026-11-27"
-    },
-    {
-      "sport": "Futebol masculino",
       "title": "Brasileirão 2026",
       "start": "",
-      "end": "",
-      "description": "Temporada de 2026 em fase final; confira a programação do Vasco.",
-      "url": "https://www.cbf.com.br/",
+      "end": "2026-12-02",
+      "description": "Última rodada às 21h30 de Brasília.",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro/serie-a/cbf-publica-tabela-detalhada-das-duas-rodadas-finais-do-brasileirao",
       "kind": "atual",
-      "verified": "2026-11-27"
+      "verified": "2026-11-28",
+      "competition": "Brasileirão Série A"
     },
     {
       "sport": "Futebol masculino",
@@ -96,30 +87,37 @@
       "title": "Superliga Brasileira",
       "start": "",
       "end": "",
-      "description": "Temporada 2026/27 em andamento na data da consulta; confira rodadas na CBV.",
+      "description": "Temporada 2026/27 em andamento; calendário oficial de encerramento ainda a confirmar.",
       "url": "https://cbv.com.br/volei-de-quadra/superliga-a-masculina",
       "kind": "atual",
-      "verified": "2026-11-27"
+      "verified": "2026-11-28",
+      "competition": "Superliga Brasileira",
+      "endEstimate": "Abril/maio de 2027 (previsão habitual; final a confirmar).",
+      "nextEstimate": "Outubro de 2027 (previsão habitual; tabela a confirmar)."
     },
     {
       "sport": "Basquete masculino",
       "title": "NBA",
       "start": "",
       "end": "2027-04-11",
-      "description": "Temporada regular em andamento; playoffs na sequência. Prioridade: Lakers.",
+      "description": "Temporada regular termina em 11/04; playoffs na sequência.",
       "url": "https://www.nba.com/news/2026-27-nba-regular-season-schedule",
       "kind": "atual",
-      "verified": "2026-11-27"
+      "verified": "2026-11-28",
+      "competition": "NBA — temporada regular",
+      "nextEstimate": "Outubro de 2027 (previsão habitual; calendário 2027/28 a confirmar)."
     },
     {
       "sport": "Futebol americano",
       "title": "NFL",
       "start": "2026-09-09",
       "end": "2027-01-10",
-      "description": "Temporada regular em andamento; playoffs na sequência. Prioridade: Chiefs.",
-      "url": "https://media.nfl.com/football-information/2026/news/2026-nfl-schedule-announced",
+      "description": "Temporada regular; playoffs e Super Bowl em seguida.",
+      "url": "https://www.nfl.com/news/2026-27-national-football-league-important-dates",
       "kind": "confirmado",
-      "verified": "2026-11-27"
+      "verified": "2026-11-28",
+      "competition": "NFL — temporada regular",
+      "nextEstimate": "Setembro de 2027 (previsão habitual; calendário oficial a confirmar)."
     },
     {
       "sport": "Ginástica artística feminina",
@@ -408,6 +406,95 @@
       "end": "2027-03-14",
       "description": "Primeiro fim de semana da temporada; data e horário da classificação a confirmar.",
       "url": "https://www.fia.com/news/2027-fia-formula-one-world-championship-calendar-announced",
+      "kind": "confirmado",
+      "verified": "2026-11-28"
+    },
+    {
+      "sport": "Futebol masculino",
+      "competition": "Premier League",
+      "title": "Premier League 2026/27",
+      "start": "2026-08-21",
+      "end": "2027-05-30",
+      "description": "Temporada atual; acompanhar Manchester City.",
+      "url": "https://www.premierleague.com/en/news/4468487",
+      "kind": "confirmado",
+      "verified": "2026-11-28"
+    },
+    {
+      "sport": "Futebol masculino",
+      "competition": "Premier League",
+      "title": "Premier League 2027/28",
+      "start": "2027-08-13",
+      "end": "2028-05-21",
+      "description": "Datas confirmadas pela Premier League.",
+      "url": "https://www.premierleague.com/en/news/4764637/dates-for-202728-premier-league-season-confirmed",
+      "kind": "confirmado",
+      "verified": "2026-11-28"
+    },
+    {
+      "sport": "Futebol masculino",
+      "competition": "Champions League",
+      "title": "Champions League 2026/27",
+      "start": "2026-07-07",
+      "end": "2027-06-05",
+      "description": "Final em Madrid. Acompanhar Real Madrid e Manchester City.",
+      "url": "https://www.uefa.com/uefachampionsleague/news/02a6-20d57cfcd03e-407c22a7f465-1000--2026-27-champions-league-teams-draws-format-final/",
+      "kind": "confirmado",
+      "verified": "2026-11-28",
+      "nextEstimate": "Julho de 2027 (preliminares); fase de liga normalmente em setembro. Datas oficiais ainda a confirmar."
+    },
+    {
+      "sport": "Futebol masculino",
+      "competition": "Copa do Brasil",
+      "title": "Copa do Brasil 2026",
+      "start": "",
+      "end": "2026-12-06",
+      "description": "Final única, às 16h.",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil/copa-brasil-masculino/gremio-e-palmeiras-decidem-copa-do-brasil-2026-no-dia-6-de-dezembro-as-16-h",
+      "kind": "atual",
+      "verified": "2026-11-28"
+    },
+    {
+      "sport": "Futebol masculino",
+      "competition": "Libertadores",
+      "title": "Libertadores 2026",
+      "start": "",
+      "end": "2026-11-28",
+      "description": "Final de 2026 em 28/11.",
+      "url": "https://www.metropoles.com/esportes/conmebol-divulga-horarios-das-finais-da-libertadores-e-sul-americana",
+      "kind": "atual",
+      "verified": "2026-11-28"
+    },
+    {
+      "sport": "Futebol masculino",
+      "competition": "Sul-Americana",
+      "title": "Sul-Americana 2026",
+      "start": "",
+      "end": "2026-11-21",
+      "description": "Final da edição de 2026 em 21/11.",
+      "url": "https://www.metropoles.com/esportes/conmebol-divulga-horarios-das-finais-da-libertadores-e-sul-americana",
+      "kind": "confirmado",
+      "verified": "2026-11-28"
+    },
+    {
+      "sport": "Fórmula 1",
+      "competition": "Todos os Grandes Prêmios",
+      "title": "Fórmula 1 — temporada 2026",
+      "start": "2026-03-06",
+      "end": "2026-12-06",
+      "description": "Último GP em Abu Dhabi, 6/12. Calendário 2027 inicia no Bahrein.",
+      "url": "https://corp.formula1.com/formula-1-and-fia-announce-2026-calendar/",
+      "kind": "confirmado",
+      "verified": "2026-11-28"
+    },
+    {
+      "sport": "Fórmula 1",
+      "competition": "Treinos classificatórios",
+      "title": "Classificatórios — temporada 2026",
+      "start": "2026-03-06",
+      "end": "2026-12-06",
+      "description": "Último fim de semana em Abu Dhabi; sessão classificatória antes da corrida.",
+      "url": "https://www.formula1.com/en/racing/2026/united-arab-emirates",
       "kind": "confirmado",
       "verified": "2026-11-28"
     }
