@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-27",
+  "updatedAt": "2026-11-28",
   "entries": [
     {
       "sport": "Futebol masculino",
@@ -230,6 +230,186 @@
       "url": "https://lolesports.com/pt-BR/news/lol-esports-2027-and-beyond",
       "kind": "pendente",
       "verified": "2026-11-27"
+    },
+    {
+      "sport": "Futebol masculino",
+      "title": "Copa do Brasil",
+      "start": "2027-01-06",
+      "end": "2027-12-05",
+      "description": "Abertura da competição; estreia do Vasco depende da fase e da tabela.",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro/a/cbf-oficializa-calendario-do-futebol-profissional-masculino-de-2027",
+      "kind": "confirmado",
+      "verified": "2026-11-28"
+    },
+    {
+      "sport": "Futebol masculino",
+      "title": "Libertadores",
+      "start": "2027-02-03",
+      "end": "2027-11-27",
+      "description": "Início previsto da fase preliminar; jogos individuais a confirmar.",
+      "url": "https://www.afa.com.ar/es/posts/calendario-de-la-copa-libertadores-copa-sudamericana-y-recopa-2027",
+      "kind": "confirmado",
+      "verified": "2026-11-28"
+    },
+    {
+      "sport": "Futebol masculino",
+      "title": "Sul-Americana",
+      "start": "2027-03-03",
+      "end": "2027-11-20",
+      "description": "Início previsto da primeira fase; jogos individuais a confirmar.",
+      "url": "https://www.afa.com.ar/es/posts/calendario-de-la-copa-libertadores-copa-sudamericana-y-recopa-2027",
+      "kind": "confirmado",
+      "verified": "2026-11-28"
+    },
+    {
+      "sport": "Futebol masculino",
+      "title": "Copa do Mundo",
+      "start": "",
+      "end": "",
+      "description": "Próxima edição em 2030; sem edição em 2027. Datas exatas a confirmar.",
+      "url": "https://www.fifa.com/en/tournaments/mens/worldcup",
+      "kind": "confirmado",
+      "verified": "2026-11-28"
+    },
+    {
+      "sport": "Futebol masculino",
+      "title": "Mundial de Clubes",
+      "start": "",
+      "end": "",
+      "description": "Próxima edição prevista para 2029; sem edição em 2027. Não confundir com a Copa Intercontinental.",
+      "url": "https://www.fifa.com/en/tournaments/mens/club-world-cup",
+      "kind": "confirmado",
+      "verified": "2026-11-28"
+    },
+    {
+      "sport": "Futebol masculino",
+      "title": "Copa América",
+      "start": "",
+      "end": "",
+      "description": "Próxima edição prevista para 2028; calendário detalhado a confirmar.",
+      "url": "https://copaamerica.com/",
+      "kind": "confirmado",
+      "verified": "2026-11-28"
+    },
+    {
+      "sport": "Vôlei feminino",
+      "title": "Copa do Mundo de Vôlei",
+      "start": "2027-08-19",
+      "end": "2027-09-05",
+      "description": "Mundial de seleções nos EUA e Canadá; calendário revisado pela FIVB.",
+      "url": "https://www.fivb.com/fivb-board-of-administration-meets-in-punta-cana-with-shared-ambition-to-make-volleyball-develop-and-grow-the-sport-around-the-world/",
+      "kind": "confirmado",
+      "verified": "2026-11-28"
+    },
+    {
+      "sport": "Vôlei masculino",
+      "title": "Copa do Mundo de Vôlei",
+      "start": "2027-09-09",
+      "end": "",
+      "description": "Mundial masculino na Polônia; abertura revisada pela FIVB.",
+      "url": "https://www.fivb.com/fivb-board-of-administration-meets-in-punta-cana-with-shared-ambition-to-make-volleyball-develop-and-grow-the-sport-around-the-world/",
+      "kind": "confirmado",
+      "verified": "2026-11-28"
+    },
+    {
+      "sport": "Basquete masculino",
+      "title": "NBA — playoffs e finais",
+      "start": "2027-04-17",
+      "end": "",
+      "description": "Abertura dos playoffs; presença dos Lakers depende da classificação.",
+      "url": "https://www.nba.com/news/key-dates",
+      "kind": "confirmado",
+      "verified": "2026-11-28"
+    },
+    {
+      "sport": "Futebol americano",
+      "title": "Super Bowl",
+      "start": "2027-02-14",
+      "end": "2027-02-14",
+      "description": "Super Bowl LXI; participação dos Chiefs depende dos playoffs.",
+      "url": "https://www.nfl.com/super-bowl/",
+      "kind": "confirmado",
+      "verified": "2026-11-28"
+    },
+    {
+      "sport": "Ginástica artística feminina",
+      "title": "Campeonato Mundial",
+      "start": "2027-09-29",
+      "end": "2027-10-08",
+      "description": "Mundial em Chengdu; acompanhar brasileiras.",
+      "url": "https://www.gymnastics.sport/site/events/detail.php?id=17648&type=sport",
+      "kind": "confirmado",
+      "verified": "2026-11-28"
+    },
+    {
+      "sport": "Tênis masculino",
+      "title": "Roland Garros",
+      "start": "2027-05-23",
+      "end": "2027-06-06",
+      "description": "Chave principal; brasileiros a confirmar.",
+      "url": "https://prod.lta.org.uk/fan-zone/roland-garros/news/what-is-the-schedule/",
+      "kind": "confirmado",
+      "verified": "2026-11-28"
+    },
+    {
+      "sport": "Tênis masculino",
+      "title": "Wimbledon",
+      "start": "2027-06-28",
+      "end": "2027-07-11",
+      "description": "Chave principal; brasileiros a confirmar.",
+      "url": "https://www.lta.org.uk/fan-zone/event-calendar/?eventtype=Grand+Slam&fltr=y&sort=-",
+      "kind": "confirmado",
+      "verified": "2026-11-28"
+    },
+    {
+      "sport": "Tênis masculino",
+      "title": "US Open",
+      "start": "2027-08-29",
+      "end": "2027-09-12",
+      "description": "Chave principal; brasileiros a confirmar.",
+      "url": "https://www.wtatennis.com/tournaments/905/us-open/2027",
+      "kind": "confirmado",
+      "verified": "2026-11-28"
+    },
+    {
+      "sport": "Tênis masculino",
+      "title": "ATP Masters 1000",
+      "start": "2027-03-03",
+      "end": "2027-03-14",
+      "description": "Primeiro Masters 1000: Indian Wells. Datas do calendário ATP.",
+      "url": "https://www.atptour.com/en/news/2027-atp-tour-calendar-release",
+      "kind": "confirmado",
+      "verified": "2026-11-28"
+    },
+    {
+      "sport": "Tênis masculino",
+      "title": "ATP Finals",
+      "start": "2027-11-14",
+      "end": "",
+      "description": "Abertura prevista em Turim.",
+      "url": "https://atptourexperiences.com/calendar-of-events",
+      "kind": "confirmado",
+      "verified": "2026-11-28"
+    },
+    {
+      "sport": "Fórmula 1",
+      "title": "Corridas sprint",
+      "start": "2027-03-12",
+      "end": "2027-03-14",
+      "description": "Primeiro fim de semana com sprint no Bahrein; horário da sessão a confirmar.",
+      "url": "https://www.fia.com/news/2027-fia-formula-one-world-championship-calendar-announced",
+      "kind": "confirmado",
+      "verified": "2026-11-28"
+    },
+    {
+      "sport": "Fórmula 1",
+      "title": "Treinos classificatórios",
+      "start": "2027-03-12",
+      "end": "2027-03-14",
+      "description": "Primeiro fim de semana da temporada; data e horário da classificação a confirmar.",
+      "url": "https://www.fia.com/news/2027-fia-formula-one-world-championship-calendar-announced",
+      "kind": "confirmado",
+      "verified": "2026-11-28"
     }
   ]
 }
