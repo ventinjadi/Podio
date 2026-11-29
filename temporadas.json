@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-11-29",
   "entries": [
     {
       "sport": "Futebol masculino",
@@ -45,12 +45,12 @@
     {
       "sport": "Futebol feminino",
       "title": "Seleção Brasileira",
-      "start": "",
-      "end": "",
-      "description": "CBF negocia amistosos preparatórios para a Copa; datas dos próximos jogos a verificar.",
-      "url": "https://www.fifa.com/pt/articles/jogos-brasil-feminino-2026-2027",
-      "kind": "pendente",
-      "verified": "2026-11-27"
+      "start": "2026-11-29",
+      "end": "2026-12-05",
+      "description": "Última Data FIFA de 2026: dois amistosos no Japão. Próximos compromissos de 2027 a confirmar.",
+      "url": "https://www.cbf.com.br/selecao-brasileira/noticias/selecao-feminina-principal/a/selecao-brasileira-feminina-e-convocada-para-amistosos-com-o-japao",
+      "kind": "confirmado",
+      "verified": "2026-11-29"
     },
     {
       "sport": "Futebol feminino",
@@ -460,10 +460,10 @@
       "title": "Libertadores 2026",
       "start": "",
       "end": "2026-11-28",
-      "description": "Final de 2026 em 28/11.",
-      "url": "https://www.metropoles.com/esportes/conmebol-divulga-horarios-das-finais-da-libertadores-e-sul-americana",
-      "kind": "atual",
-      "verified": "2026-11-28"
+      "description": "Encerrada em 28/11: Palmeiras campeão, 1 a 0 sobre Estudiantes.",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro-serie-a/a/palmeiras-e-campeao-da-conmebol-libertadores-pela-quarta-vez",
+      "kind": "confirmado",
+      "verified": "2026-11-29"
     },
     {
       "sport": "Futebol masculino",
@@ -482,10 +482,10 @@
       "title": "Fórmula 1 — temporada 2026",
       "start": "2026-03-06",
       "end": "2026-12-06",
-      "description": "Último GP em Abu Dhabi, 6/12. Calendário 2027 inicia no Bahrein.",
-      "url": "https://corp.formula1.com/formula-1-and-fia-announce-2026-calendar/",
+      "description": "Última corrida em Abu Dhabi, 06/12 às 10h de Brasília.",
+      "url": "https://www.formula1.com/en/latest/article/formula-1-etihad-airways-abu-dhabi-grand-prix-2026.5mmDojxBdiltjPgeIxAKOq",
       "kind": "confirmado",
-      "verified": "2026-11-28"
+      "verified": "2026-11-29"
     },
     {
       "sport": "Fórmula 1",
