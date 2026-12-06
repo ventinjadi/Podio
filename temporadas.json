@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-12-06",
   "entries": [
     {
       "sport": "Futebol masculino",
@@ -8,7 +8,7 @@
       "end": "2026-12-02",
       "description": "Última rodada às 21h30 de Brasília.",
       "url": "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro/serie-a/cbf-publica-tabela-detalhada-das-duas-rodadas-finais-do-brasileirao",
-      "kind": "atual",
+      "kind": "confirmado",
       "verified": "2026-11-28",
       "competition": "Brasileirão Série A"
     },
@@ -184,10 +184,10 @@
       "title": "SLS Super Crown",
       "start": "2026-12-12",
       "end": "2026-12-13",
-      "description": "Final da temporada em São Paulo; acompanhar Rayssa Leal.",
-      "url": "https://www.streetleague.com/supercrownwc2026",
+      "description": "12/12: classificatórias e estreia da Nations Cup; 13/12: finais feminina e masculina. Cronograma previsto sujeito a alteração.",
+      "url": "https://www.ticketmaster.com.br/event/sls-supercrown-2026",
       "kind": "confirmado",
-      "verified": "2026-11-27"
+      "verified": "2026-12-06"
     },
     {
       "sport": "Skate street",
@@ -437,10 +437,10 @@
       "title": "Champions League 2026/27",
       "start": "2026-07-07",
       "end": "2027-06-05",
-      "description": "Final em Madrid. Acompanhar Real Madrid e Manchester City.",
-      "url": "https://www.uefa.com/uefachampionsleague/news/02a6-20d57cfcd03e-407c22a7f465-1000--2026-27-champions-league-teams-draws-format-final/",
+      "description": "Fase de liga até 27/01/2027; final em 05/06/2027. Acompanhar Real Madrid e Manchester City.",
+      "url": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-league-pha/",
       "kind": "confirmado",
-      "verified": "2026-11-28",
+      "verified": "2026-12-06",
       "nextEstimate": "Julho de 2027 (preliminares); fase de liga normalmente em setembro. Datas oficiais ainda a confirmar."
     },
     {
