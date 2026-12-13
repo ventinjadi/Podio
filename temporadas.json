@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-13",
   "entries": [
     {
       "sport": "Futebol masculino",
@@ -222,12 +222,12 @@
     {
       "sport": "E-sports",
       "title": "CBLOL 2027",
-      "start": "",
+      "start": "2027-01-23",
       "end": "",
-      "description": "Abertura do circuito de 2027 ainda sem data confirmada na consulta; acompanhar paiN Gaming.",
-      "url": "https://lolesports.com/pt-BR/news/lol-esports-2027-and-beyond",
-      "kind": "pendente",
-      "verified": "2026-11-27"
+      "description": "Abertura anunciada pela Riot; estreia da paiN e horários a confirmar.",
+      "url": "https://lolesports.com/pt-BR/news/novo-estdio-com-plateia-vem-a-a-riot-games-arena-so-paulo-2",
+      "kind": "confirmado",
+      "verified": "2026-12-13"
     },
     {
       "sport": "Futebol masculino",
@@ -451,7 +451,7 @@
       "end": "2026-12-06",
       "description": "Final única, às 16h.",
       "url": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil/copa-brasil-masculino/gremio-e-palmeiras-decidem-copa-do-brasil-2026-no-dia-6-de-dezembro-as-16-h",
-      "kind": "atual",
+      "kind": "confirmado",
       "verified": "2026-11-28"
     },
     {
@@ -497,6 +497,16 @@
       "url": "https://www.formula1.com/en/racing/2026/united-arab-emirates",
       "kind": "confirmado",
       "verified": "2026-11-28"
+    },
+    {
+      "sport": "Vôlei masculino",
+      "title": "Mundial de Clubes 2026",
+      "start": "2026-12-15",
+      "end": "2026-12-20",
+      "description": "Polônia; semifinais 19/12 e final 20/12.",
+      "url": "https://www.fivb.com/club-world-championship-schedule-revealed-as-tickets-go-on-sale-tomorrow/",
+      "kind": "confirmado",
+      "verified": "2026-12-13"
     }
   ]
 }
