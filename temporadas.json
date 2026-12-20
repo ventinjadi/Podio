@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13",
+  "updatedAt": "2026-12-20",
   "entries": [
     {
       "sport": "Futebol masculino",
@@ -27,10 +27,10 @@
       "title": "Brasileirão Série A 2027",
       "start": "2027-01-27",
       "end": "2027-12-01",
-      "description": "Início do campeonato divulgado pela CBF.",
-      "url": "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro/a/cbf-oficializa-calendario-do-futebol-profissional-masculino-de-2027",
+      "description": "Tabela básica divulgada em 19/12: Vasco × Corinthians na rodada de 27–28/01; horário a confirmar. Última rodada 01/12.",
+      "url": "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro-serie-a/a/cbf-divulga-tabela-do-campeonato-brasileiro-serie-a-2027",
       "kind": "confirmado",
-      "verified": "2026-11-27"
+      "verified": "2026-12-20"
     },
     {
       "sport": "Futebol masculino",
@@ -214,10 +214,10 @@
       "title": "GP do Bahrein — abertura 2027",
       "start": "2027-03-12",
       "end": "2027-03-14",
-      "description": "Primeiro GP da temporada de 2027; 2026 ainda está em fase final.",
-      "url": "https://www.formula1.com/en/racing/2027",
+      "description": "Primeiro GP: corrida 14/03 às 12h de Brasília.",
+      "url": "https://www.formula1.com/pt-BR/latest/article/official-grand-prix-start-times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G",
       "kind": "confirmado",
-      "verified": "2026-11-27"
+      "verified": "2026-12-20"
     },
     {
       "sport": "E-sports",
@@ -394,20 +394,20 @@
       "title": "Corridas sprint",
       "start": "2027-03-12",
       "end": "2027-03-14",
-      "description": "Primeiro fim de semana com sprint no Bahrein; horário da sessão a confirmar.",
-      "url": "https://www.fia.com/news/2027-fia-formula-one-world-championship-calendar-announced",
+      "description": "Primeiro sprint no Bahrein, às 9h de Brasília; 10 fins de semana sprint em 2027.",
+      "url": "https://www.formula1.com/pt-BR/latest/article/official-grand-prix-start-times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G",
       "kind": "confirmado",
-      "verified": "2026-11-28"
+      "verified": "2026-12-20"
     },
     {
       "sport": "Fórmula 1",
       "title": "Treinos classificatórios",
       "start": "2027-03-12",
       "end": "2027-03-14",
-      "description": "Primeiro fim de semana da temporada; data e horário da classificação a confirmar.",
-      "url": "https://www.fia.com/news/2027-fia-formula-one-world-championship-calendar-announced",
+      "description": "Classificação do Bahrein às 13h de Brasília.",
+      "url": "https://www.formula1.com/pt-BR/latest/article/official-grand-prix-start-times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G",
       "kind": "confirmado",
-      "verified": "2026-11-28"
+      "verified": "2026-12-20"
     },
     {
       "sport": "Futebol masculino",
@@ -503,10 +503,10 @@
       "title": "Mundial de Clubes 2026",
       "start": "2026-12-15",
       "end": "2026-12-20",
-      "description": "Polônia; semifinais 19/12 e final 20/12.",
-      "url": "https://www.fivb.com/club-world-championship-schedule-revealed-as-tickets-go-on-sale-tomorrow/",
+      "description": "Sada Cruzeiro e Vôlei Renata eliminados na fase de grupos; final em 20/12.",
+      "url": "https://www.volleyballworld.com/br/volleyball/competitions/club-world-championship-men/news/sada-cruzeiro-tropeca-al-ahly-eliminado-mundial-clubes-masculino-volei",
       "kind": "confirmado",
-      "verified": "2026-12-13"
+      "verified": "2026-12-20"
     }
   ]
 }
